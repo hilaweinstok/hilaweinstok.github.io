@@ -10,7 +10,7 @@ main{min-height:100svh;position:relative;display:flex;flex-direction:column;text
 .label{margin-top:12px;letter-spacing:.22em;font-weight:800;font-size:clamp(10px,1.25vw,16px);text-shadow:0 2px 12px #00374b}
 .date{font-size:clamp(13px,2vw,23px);font-weight:800;letter-spacing:.12em;margin-top:18px;text-shadow:0 2px 12px #00374b}
 .fliparea{position:absolute;inset:auto 0 15%;height:135px;overflow:hidden;pointer-events:none}
-.pair{position:absolute;left:0;bottom:8px;display:flex;gap:7px;animation:travel 17s linear infinite}
+.pair{position:absolute;left:0;bottom:8px;display:flex;gap:7px;animation:travel 17s linear infinite;animation-delay:-5s}
 .flip{font-family:'Apple Color Emoji','Segoe UI Emoji',sans-serif;font-size:clamp(60px,8vw,98px);display:inline-block;filter:drop-shadow(0 5px 4px #00333c8c);animation:hop .55s ease-in-out infinite alternate}
 .flip:nth-child(2){animation-delay:.55s}
 @keyframes hop{from{transform:translateY(5px) rotate(-26deg)}to{transform:translateY(-32px) rotate(18deg)}}@keyframes travel{0%{transform:translateX(-200px)}100%{transform:translateX(calc(100vw + 200px))}}
