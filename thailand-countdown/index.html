@@ -1,59 +1,23 @@
-<!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#143d54">
-<title>GOODBYE REAL LIFE. — Thailand Countdown</title>
-<style>
-*{box-sizing:border-box}
-html,body{margin:0;min-height:100%;font-family:Arial,Helvetica,sans-serif;color:#fff}
-body{background:#1c6778;overflow:hidden}
-.backdrop{position:fixed;inset:0;background:linear-gradient(180deg,rgba(2,34,50,.49),rgba(2,34,50,.02) 48%,rgba(2,34,50,.18)),url("https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=2200&q=85") center center/cover;z-index:-1}
-.content{position:relative;min-height:100svh;display:flex;flex-direction:column;align-items:center;text-align:center;padding:clamp(24px,5vw,54px) 16px}
-h1{margin:0 0 22px;font-size:clamp(33px,6vw,88px);font-weight:900;line-height:.98;letter-spacing:-.06em;text-shadow:0 4px 18px rgba(0,25,35,.4)}
-h1 em{font-style:italic}
-.countdown{display:flex;justify-content:center;align-items:flex-start;gap:clamp(9px,2.5vw,32px);width:100%;max-width:900px;text-shadow:0 3px 22px #00273355}
-.slot{min-width:0;flex:1}
-.number{font-size:clamp(43px,10vw,128px);line-height:1;font-weight:800;letter-spacing:-.07em;font-variant-numeric:tabular-nums}
-.unit{margin-top:10px;font-size:clamp(10px,1.6vw,17px);font-weight:700;letter-spacing:.17em}
-.date{margin-top:27px;font-size:clamp(13px,2vw,20px);font-weight:800;letter-spacing:.24em;text-shadow:0 2px 12px #002c3580}
-.flipflop-stage{position:absolute;left:0;right:0;bottom:clamp(45px,11vh,125px);height:120px;pointer-events:none;overflow:hidden}
-.walker{position:absolute;left:0;top:20px;display:flex;align-items:center;gap:0;white-space:nowrap;animation:cross-beach 12s linear infinite;filter:drop-shadow(0 11px 6px rgba(0,0,0,.27))}
-.sandal{display:inline-block;font-size:clamp(52px,8vw,90px);line-height:1;transform-origin:center 85%;font-family:"Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif}
-.sandal.first{animation:step-left .74s ease-in-out infinite alternate}
-.sandal.second{animation:step-right .74s ease-in-out infinite alternate .37s;transform:scaleX(-1)}
-@keyframes step-left{0%{transform:translateY(2px) rotate(-25deg)}100%{transform:translateY(-28px) rotate(17deg)}}
-@keyframes step-right{0%{transform:translateY(2px) scaleX(-1) rotate(-25deg)}100%{transform:translateY(-28px) scaleX(-1) rotate(18deg)}}
-@keyframes cross-beach{from{transform:translateX(-160px)}to{transform:translateX(calc(100vw + 160px))}}
-.caption{position:absolute;bottom:clamp(15px,4vh,36px);left:0;right:0;text-align:center;font-size:clamp(10px,1.6vw,14px);font-weight:800;letter-spacing:.3em;text-shadow:0 2px 12px #00313a}
-@media(max-width:600px){.content{padding-top:36px}.number{font-size:clamp(38px,10vw,65px)}.unit{letter-spacing:.05em}.flipflop-stage{bottom:12vh}}
-@media(prefers-reduced-motion:reduce){.walker{animation:none;left:calc(50% - 65px)}.sandal.first,.sandal.second{animation:none}}
-</style>
-</head>
-<body>
-<div class="backdrop" aria-hidden="true"></div>
-<main class="content">
-<h1>GOODBYE <em>REAL LIFE.</em></h1>
-<div class="countdown" aria-label="Time until the Thailand trip">
-<div class="slot"><div class="number" id="days">--</div><div class="unit">DAYS</div></div>
-<div class="slot"><div class="number" id="hours">--</div><div class="unit">HOURS</div></div>
-<div class="slot"><div class="number" id="minutes">--</div><div class="unit">MINUTES</div></div>
-<div class="slot"><div class="number" id="seconds">--</div><div class="unit">SECONDS</div></div>
-</div>
-<div class="date">THAILAND · 21 JANUARY 2027</div>
-<div class="flipflop-stage" aria-hidden="true"><div class="walker"><span class="sandal first">🩴</span><span class="sandal second">🩴</span></div></div>
-<div class="caption">THE ESCAPE IS GETTING CLOSER</div>
-</main>
-<script>
-const departure=Date.parse('2027-01-21T00:00:00+02:00');
-const ids=['days','hours','minutes','seconds'];
-const elements=Object.fromEntries(ids.map(id=>[id,document.getElementById(id)]));
-function tick(){
-const s=Math.max(0,Math.floor((departure-Date.now())/1000));
-const values={days:Math.floor(s/86400),hours:Math.floor(s/3600)%24,minutes:Math.floor(s/60)%60,seconds:s%60};
-for(const id of ids){elements[id].textContent=String(values[id]).padStart(2,'0')}
-}
-tick();setInterval(tick,1000);
-</script>
-</body>
-</html>
+<!doctype html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>GOODBYE REAL LIFE. — Thailand 2027</title><style>
+*{box-sizing:border-box}html,body{margin:0;min-height:100%;color:white;font-family:Arial,Helvetica,sans-serif}
+body{background:#145a69;overflow-x:hidden}
+.scenery{position:fixed;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(0,28,47,.46),rgba(0,28,47,.12) 38%,rgba(0,28,47,.03) 75%),url('https://lirp.cdn-website.com/7c4657b8/dms3rep/multi/opt/Railay-Beach-in-Krabi-Thailand-1920w.png') center center/cover no-repeat}
+main{min-height:100svh;position:relative;display:flex;flex-direction:column;text-align:center;align-items:center;padding:clamp(20px,4vh,48px) 12px}
+.title{font-size:clamp(32px,6.6vw,106px);letter-spacing:-.065em;line-height:1;font-weight:900;margin:0 0 22px;text-shadow:0 3px 18px #16394099}
+.title em{font-style:italic}
+.clock{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));width:min(1150px,100%);gap:clamp(5px,1.8vw,20px)}
+.cell{min-width:0}.number{font-weight:900;font-size:clamp(39px,10.1vw,158px);letter-spacing:-.07em;line-height:1;font-variant-numeric:tabular-nums;text-shadow:0 4px 20px #00374b9c}
+.label{margin-top:12px;letter-spacing:.22em;font-weight:800;font-size:clamp(10px,1.25vw,16px);text-shadow:0 2px 12px #00374b}
+.date{font-size:clamp(13px,2vw,23px);font-weight:800;letter-spacing:.12em;margin-top:18px;text-shadow:0 2px 12px #00374b}
+.fliparea{position:absolute;inset:auto 0 15%;height:135px;overflow:hidden;pointer-events:none}
+.pair{position:absolute;left:0;bottom:8px;display:flex;gap:7px;animation:travel 17s linear infinite}
+.flip{font-family:'Apple Color Emoji','Segoe UI Emoji',sans-serif;font-size:clamp(60px,8vw,98px);display:inline-block;filter:drop-shadow(0 5px 4px #00333c8c);animation:hop .55s ease-in-out infinite alternate}
+.flip:nth-child(2){animation-delay:.55s}
+@keyframes hop{from{transform:translateY(5px) rotate(-26deg)}to{transform:translateY(-32px) rotate(18deg)}}@keyframes travel{0%{transform:translateX(-200px)}100%{transform:translateX(calc(100vw + 200px))}}
+@media(max-width:550px){.title{margin-bottom:22px}.number{font-size:clamp(38px,10vw,64px)}.label{letter-spacing:.08em;margin-top:7px}.fliparea{bottom:12%}.scenery{background-position:42% center}}
+@media(prefers-reduced-motion:reduce){.pair{animation:none;left:calc(50% - 90px)}.flip{animation:none}}
+</style></head><body><div class="scenery"></div><main><h1 class="title">GOODBYE <em>REAL LIFE.</em></h1><div class="clock" role="timer" aria-label="Countdown to Thailand">
+<div class="cell"><div class="number" id="days">--</div><div class="label">DAYS</div></div><div class="cell"><div class="number" id="hours">--</div><div class="label">HOURS</div></div><div class="cell"><div class="number" id="minutes">--</div><div class="label">MINUTES</div></div><div class="cell"><div class="number" id="seconds">--</div><div class="label">SECONDS</div></div></div><div class="date">THAILAND · 21 JANUARY 2027</div>
+<div class="fliparea" aria-hidden="true"><div class="pair"><span class="flip">🩴</span><span class="flip">🩴</span></div></div></main><script>
+const target=new Date('2027-01-21T00:00:00+02:00').getTime();function tick(){const t=Math.max(0,Math.floor((target-Date.now())/1000)),parts=[Math.floor(t/86400),Math.floor(t/3600)%24,Math.floor(t/60)%60,t%60];['days','hours','minutes','seconds'].forEach((k,i)=>document.getElementById(k).textContent=String(parts[i]).padStart(2,'0'))}tick();setInterval(tick,1000);
+</script></body></html>
